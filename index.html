@@ -11,6 +11,7 @@
     height: 100vh;
     width: 100vw;
     font-family: 'Segoe UI', Arial, sans-serif;
+    color: white;
   }
   .star-bg {
     position: fixed;
@@ -29,12 +30,12 @@
     overflow: hidden;
   }
   .card3d {
-    width: 320px; max-width: 92vw; min-height: 400px;
+    width: 320px; max-width: 92vw; min-height: 460px;
     background: linear-gradient(135deg,#ffc6e9 92%,#d588be 100%);
     border: 6px solid #990a3a;
     border-radius: 38px;
     box-shadow: 0 10px 25px #18042e22;
-    position: relative; padding: 28px 14px 14px 14px;
+    position: relative; padding: 28px 14px 20px 14px;
     overflow: visible;
     transform-style: preserve-3d;
     will-change: transform;
@@ -61,6 +62,16 @@
   @keyframes fadeInMsg {
     from { opacity: 0; transform: translateZ(0) scale(0.85);}
     to   { opacity: 1; transform: translateZ(40px) scale(1);}
+  }
+  p.message {
+    margin: 0 auto;
+    color: #fff;
+    font-size: 1rem;
+    text-align: center;
+    line-height: 1.4;
+    width: 85%;
+    padding: 0 5px;
+    transform: translateZ(30px);
   }
   .hearts3d {
     pointer-events: none;
@@ -94,9 +105,10 @@
     100% { transform: scale(1.5) translateY(-100vh) translateZ(40px) rotateZ(30deg); opacity: .15;}
   }
   @media(max-width:510px){
-    .card3d{min-height:300px;width:94vw;max-width:97vw;}
+    .card3d{min-height:400px;width:94vw;max-width:97vw;}
     .card-photo {width:90px;height:90px;}
     h1 {font-size:1.1rem;}
+    p.message { font-size: 0.9rem; }
   }
   #play-overlay {
     position: fixed;
@@ -131,6 +143,7 @@
       </div>
       <img src="IMG-20250916-WA0004.jpg" alt="Chetna's photo" class="card-photo"/>
       <h1>Happy Birthday Cherry🍒!</h1>
+      <p class="message">Thank you Chetna mor life k asbar lagi mui bahut khus ache tate pai ki tui mor wife, maa, sister, aunty sabu aau sabu bele khus raha tor sange sara jiban bitabar k chanhuche....Maa samlei always bless you mor Cherry😊</p>
     </div>
   </div>
 
